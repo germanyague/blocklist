@@ -1,8 +1,10 @@
-# Actualizacion 2026-12-01 16:00
+# Actualizacion 2026-12-01 17:00
 20.221.74.176
 20.226.37.13
 74.249.178.164
 119.24.33.58
+135.119.112.229
+# Actualizacion 2026-12-01 16:00
 # Actualizacion 2026-12-01 15:00
 # Actualizacion 2026-12-01 14:00
 # Actualizacion 2026-12-01 13:00
